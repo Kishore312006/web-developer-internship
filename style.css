@@ -1,0 +1,90 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f6fb;
+}
+
+/* Header */
+
+header{
+background: linear-gradient(to right,#4b6cb7,#182848);
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+
+header h1{
+font-size:38px;
+margin-bottom:10px;
+}
+
+header p{
+font-size:18px;
+}
+
+/* Sections */
+
+section{
+padding:40px 10%;
+}
+
+h2{
+color:#333;
+margin-bottom:15px;
+}
+
+/* Highlights */
+
+.highlights ul{
+list-style:none;
+padding:0;
+}
+
+.highlights li{
+background:white;
+margin:10px 0;
+padding:15px;
+border-radius:8px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Qualifications */
+
+.qualifications ul{
+margin-left:20px;
+}
+
+/* Button */
+
+.cta{
+text-align:center;
+margin:40px 0;
+}
+
+.cta button{
+padding:15px 30px;
+font-size:18px;
+background:#4b6cb7;
+color:white;
+border:none;
+border-radius:25px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.cta button:hover{
+background:#182848;
+}
+
+/* Footer */
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+footer p{
+margin:5px;
+}
